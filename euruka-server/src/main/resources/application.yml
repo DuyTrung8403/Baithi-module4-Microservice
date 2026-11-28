@@ -1,0 +1,14 @@
+server:
+    port: 8761
+spring:
+    cloud:
+      service-registry:
+        auto-registration:
+            enabled: false
+    application:
+        name: euruka-server
+
+eureka:
+    client:
+        register-with-eureka: false
+        fetch-registry: false
